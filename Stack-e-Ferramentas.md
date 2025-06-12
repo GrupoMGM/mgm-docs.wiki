@@ -1,6 +1,6 @@
 - **Front-end**: Angular
 - **Back-end**: Java
 - **Banco de Dados**: Mysql
-- **Cloud: AWS
+- **Cloud**: AWS
 - **Design**: Figma
 - **Documentação**: GitHub Wiki
